@@ -287,7 +287,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1699.99,
       "model_key": "lenovo-legion-5|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -468,7 +468,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:30:22.269373+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1199.0,
       "model_key": "gigabyte|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -558,7 +558,7 @@
       "image_url": null,
       "last_alerted_at": "2026-12-04T22:10:17.060872+00:00",
       "last_alerted_price_usd": 2499.0,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 2499.0,
       "model_key": "msi-stealth-a16|rtx-5080|32gb|new",
       "near_miss_reasons": [],
@@ -1245,7 +1245,7 @@
       "image_url": null,
       "last_alerted_at": "2026-12-16T05:20:23.512932+00:00",
       "last_alerted_price_usd": 3799.99,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 3799.99,
       "model_key": "lenovo-legion-pro-7i|rtx-5090|32gb|new",
       "near_miss_reasons": [],
@@ -2060,7 +2060,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1199.0,
       "model_key": "msi|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -2200,7 +2200,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1499.99,
       "model_key": "acer|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -2337,7 +2337,7 @@
       "image_url": "https://external-preview.redd.it/TKvFwVWEWEHwc-0droLEFhlSOoVcIPIFLHPVtMfx418.jpeg?width=140&height=140&auto=webp&s=b7fdd04156acdb4dd40d7ed8bce26188a2319ff8",
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1499.0,
       "model_key": "asus|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -2847,7 +2847,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1399.99,
       "model_key": "msi-crosshair-16|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -3078,7 +3078,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1319.31,
       "model_key": "msi-crosshair-16|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -3954,7 +3954,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1499.0,
       "model_key": "asus|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -4093,7 +4093,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1449.0,
       "model_key": "hp|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -4230,7 +4230,7 @@
       "image_url": "https://d.dlnws.com/64599/1796935437-laptop-alienware-aa18250nt-gallery-1.avif?h=207&w=250",
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 3950.0,
       "model_key": "alienware|rtx-5070-ti|32gb|new",
       "near_miss_reasons": [],
@@ -4917,7 +4917,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1799.99,
       "model_key": "lenovo-legion-5i|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -5378,7 +5378,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1199.0,
       "model_key": "msi|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -6021,7 +6021,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1149.99,
       "model_key": "msi|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -6159,7 +6159,7 @@
       "image_url": "https://d.dlnws.com/64599/1701448358-dn-image-6645511.png?h=61&w=250",
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1450.0,
       "model_key": "hp|rtx-5070|unkram|open_box",
       "near_miss_reasons": [
@@ -6528,7 +6528,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1199.99,
       "model_key": "gigabyte|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -6987,7 +6987,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1349.0,
       "model_key": "msi-crosshair-16|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -7456,7 +7456,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1849.0,
       "model_key": "asus|rtx-5070|32gb|new",
       "near_miss_reasons": [],
@@ -7683,7 +7683,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 2149.99,
       "model_key": "hp|rtx-5070|32gb|new",
       "near_miss_reasons": [],
@@ -7863,7 +7863,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 2099.99,
       "model_key": "hp|rtx-5070|32gb|new",
       "near_miss_reasons": [],
@@ -7907,7 +7907,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1999.99,
       "model_key": "hp-omen-transcend-14|rtx-5070|32gb|new",
       "near_miss_reasons": [],
@@ -7997,7 +7997,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1579.99,
       "model_key": "hp-omen-15|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -8043,7 +8043,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1749.99,
       "model_key": "hp|rtx-5070|32gb|refurbished",
       "near_miss_reasons": [],
@@ -8226,7 +8226,7 @@
       "image_url": "https://d.dlnws.com/64599/1797302130-msi-cyborg-15-6-144hz-gaming-laptop-amd-ryzen-7-260-nvidia-geforce-rtx-5070-16gb-ram-1tb-ssd-2026_f1.avif?h=250&w=250",
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1199.0,
       "model_key": "msi|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -8864,7 +8864,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1849.0,
       "model_key": "asus|rtx-5070|32gb|new",
       "near_miss_reasons": [],
@@ -8945,7 +8945,7 @@
       "url": "https://www.bestbuy.com/product/asus-rog-strix-g16-16-fhd-165hz-gaming-laptop-amd-ryzen-9-8940hx-16gb-memory-geforce-rtx-5070-ti-1tb-storage-eclipse-gray/JJGGLHJLTS/sku/6613956"
     },
     "e2c54d7d31dc332d": {
-      "alert_priority": 45,
+      "alert_priority": 12,
       "category": "match",
       "current_price_usd": 3799.99,
       "deal_id": "e2c54d7d31dc332d",
@@ -8954,7 +8954,7 @@
       "image_url": null,
       "last_alerted_at": "2026-12-16T12:40:28.751891+00:00",
       "last_alerted_price_usd": 3799.99,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 3799.99,
       "model_key": "lenovo-legion-pro-7i|rtx-5090|32gb|new",
       "near_miss_reasons": [],
@@ -8968,26 +8968,24 @@
       "specs": {
         "brand": "Lenovo",
         "condition": "new",
-        "cpu": "Ultra 9 290HX",
-        "discount_pct": 28.0,
+        "cpu": null,
+        "discount_pct": null,
         "gpu": "RTX 5090",
         "model_name": "Lenovo Legion Pro 7i",
-        "msrp_usd": 5277.76,
-        "panel_type": "OLED",
+        "msrp_usd": null,
+        "panel_type": null,
         "price_usd": 3799.99,
         "ram_gb": 32,
-        "refresh_hz": 240,
-        "resolution": "QHD+",
+        "refresh_hz": null,
+        "resolution": null,
         "screen_inches": 16.0,
         "ssd_gb": 1000,
-        "store": "B&H Photo"
+        "store": "Laptop"
       },
-      "store": "B&H Photo",
-      "title": "[B&H] Lenovo Legion Pro 7i: 16\" QHD+ OLED 240Hz, Intel Ultra 9 290HX, RTX 5090, 32GB DDR5, 1TB SSD W/ 28% OFF, FOR $3799.99",
-      "triggers": [
-        "STEEP_DISCOUNT"
-      ],
-      "upvotes": 2,
+      "store": "Laptop",
+      "title": "[Laptop] Lenovo 16\" Legion Pro 7i: RTX 5090 (Laptop), 32Gb DDR5, Ultra 9 24-Core, 1TB M.2 - $3,799.99",
+      "triggers": [],
+      "upvotes": 42,
       "url": "https://www.bhphotovideo.com/c/product/1998987-REG/lenovo_83f500m7us_16_legion_pro_7i.html"
     },
     "e3534e9d4cca3402": {
@@ -9451,7 +9449,7 @@
       "image_url": null,
       "last_alerted_at": "2026-12-05T18:00:33.846164+00:00",
       "last_alerted_price_usd": 1900.0,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1900.0,
       "model_key": "gigabyte|rtx-5080|32gb|new",
       "near_miss_reasons": [],
@@ -9497,7 +9495,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1199.0,
       "model_key": "gigabyte|rtx-5070|16gb|open_box",
       "near_miss_reasons": [
@@ -9954,7 +9952,7 @@
       "image_url": "https://d.dlnws.com/64599/1797296567-27107067048_processed_730d8f8b02eb4046990bb8a02d3fdd88_202609100236001789031015211.avif?h=250&w=250",
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 2032.0,
       "model_key": "lenovo-legion-5i|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -10000,7 +9998,7 @@
       "image_url": null,
       "last_alerted_at": null,
       "last_alerted_price_usd": null,
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1249.0,
       "model_key": "msi|rtx-5070|16gb|new",
       "near_miss_reasons": [
@@ -10035,7 +10033,7 @@
       "title": "MSI Cyborg 15 Max 15.6\" FHD 144Hz Gaming Laptop w/ Core 7 240H, RTX 5070, 16GB RAM & 512GB SSD $1249 + Free Shipping w/ Walmart+ or on $35+",
       "triggers": [],
       "upvotes": null,
-      "url": "https://slickdeals.net/f/20544726-msi-cyborg-15-max-15-6-fhd-144hz-gaming-laptop-w-core-7-240h-rtx-5070-16gb-ram-512gb-ssd-1249-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2"
+      "url": "https://slickdeals.net/f/20544726-msi-cyborg-15-max-15-6-fhd-144hz-gaming-laptop-w-core-7-240h-rtx-5070-16gb-ram-512gb-ssd-1249-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     "feb0fbca37dd8d2d": {
       "alert_priority": 3,
@@ -10296,7 +10294,7 @@
       },
       {
         "date": "2026-12-16",
-        "median_price_usd": 1924.49,
+        "median_price_usd": 1999.99,
         "min_price_usd": 1849.0,
         "sample_count": 6
       }
@@ -10760,8 +10758,8 @@
   },
   "last_provider_results": [
     {
-      "listing_count": 112,
-      "message": "112 recent unique listings across 2 mode(s) x 13 queries",
+      "listing_count": 109,
+      "message": "109 recent unique listings across 2 mode(s) x 13 queries",
       "provider": "slickdeals",
       "status": "ok"
     },
@@ -10772,8 +10770,8 @@
       "status": "ok"
     },
     {
-      "listing_count": 65,
-      "message": "r/LaptopDeals: 60 via Arctic Shift; r/GamingLaptopSales: 54 via Arctic Shift; r/buildapcsales[title~laptop] Arctic Shift HTTP 422; r/buildapcsales[title~laptop] JSON HTTP 403, trying RSS; r/buildapcsales[title~laptop] RSS error (Client error '404 Not Found' for url 'https://www.reddit.com/r/buildapcsales/new.rss?limit=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)",
+      "listing_count": 8,
+      "message": "r/LaptopDeals Arctic Shift HTTP 422; r/LaptopDeals JSON HTTP 403, trying RSS; r/LaptopDeals RSS error (Client error '404 Not Found' for url 'https://www.reddit.com/r/LaptopDeals/new.rss?limit=60'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404); r/GamingLaptopSales: 54 via Arctic Shift; r/buildapcsales[title~laptop]: 100 via Arctic Shift",
       "provider": "reddit",
       "status": "ok"
     },
@@ -10790,7 +10788,7 @@
       "status": "skipped"
     }
   ],
-  "last_run_at": "2026-12-16T21:40:25.741859+00:00",
+  "last_run_at": "2026-12-16T22:00:26.769960+00:00",
   "model_lows": {
     "acer-predator-helios-neo-16s|rtx-5070-ti|32gb|refurbished": {
       "last_seen_at": "2026-11-24T19:10:20.220374+00:00",
@@ -10818,9 +10816,9 @@
       "samples": 85
     },
     "alienware|rtx-5070-ti|32gb|new": {
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 3950.0,
-      "samples": 512
+      "samples": 513
     },
     "alienware|rtx-5070|32gb|new": {
       "last_seen_at": "2026-12-03T13:40:20.072866+00:00",
@@ -10843,9 +10841,9 @@
       "samples": 127
     },
     "asus|rtx-5070|32gb|new": {
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1849.0,
-      "samples": 1958
+      "samples": 1960
     },
     "asus|rtx-5080|32gb|new": {
       "last_seen_at": "2026-11-21T02:10:19.264766+00:00",
@@ -10858,9 +10856,9 @@
       "samples": 897
     },
     "gigabyte|rtx-5080|32gb|new": {
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1899.99,
-      "samples": 1410
+      "samples": 1411
     },
     "hp-omen-15|rtx-5070|32gb|new": {
       "last_seen_at": "2026-11-30T11:20:22.084826+00:00",
@@ -10878,19 +10876,19 @@
       "samples": 75
     },
     "hp-omen-transcend-14|rtx-5070|32gb|new": {
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1999.99,
-      "samples": 247
+      "samples": 248
     },
     "hp|rtx-5070|32gb|new": {
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1799.99,
-      "samples": 2513
+      "samples": 2515
     },
     "hp|rtx-5070|32gb|refurbished": {
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 1749.99,
-      "samples": 854
+      "samples": 855
     },
     "hp|rtx-5090|32gb|new": {
       "last_seen_at": "2026-12-13T20:40:22.323878+00:00",
@@ -10928,9 +10926,9 @@
       "samples": 1058
     },
     "lenovo-legion-pro-7i|rtx-5090|32gb|new": {
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 3799.99,
-      "samples": 990
+      "samples": 992
     },
     "lenovo-legion-pro-7|rtx-5080|32gb|new": {
       "last_seen_at": "2026-11-25T23:00:29.982065+00:00",
@@ -10968,9 +10966,9 @@
       "samples": 1140
     },
     "msi-stealth-a16|rtx-5080|32gb|new": {
-      "last_seen_at": "2026-12-16T21:40:25.741859+00:00",
+      "last_seen_at": "2026-12-16T22:00:26.769960+00:00",
       "lowest_price_usd": 2499.0,
-      "samples": 1593
+      "samples": 1594
     },
     "msi-stealth-a18|rtx-5080|32gb|new": {
       "last_seen_at": "2026-11-28T12:30:20.951826+00:00",
@@ -11028,6 +11026,6 @@
       "samples": 357
     }
   },
-  "runs_count": 1801,
+  "runs_count": 1802,
   "version": 1
 }
